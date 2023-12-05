@@ -20,9 +20,9 @@ En esta Wiki podrás encontrar documentación sobre el **proyecto de fin de grad
 - [7. Fases y secuenciación de las actividades del proyecto](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/7.-Fases-Y-Secuenciacion)
 - [8. Documentancion para el cliente](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/8.-Documentancion-Para-el-Cliente)
 - [9. Puesta en marcha y ejecución](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/9.-Puesta-En-Marcha)
-- [10. Conclusiones](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/10.-Conclusiones)
-- [11. Referencias bibliográficas](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/11.-Referencias-bibliograficas)
-- [12. Anexos](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/12.-Anexos)
+- [10. Conclusiones](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/Anexo-1:-Conclusiones)
+- [11. Referencias bibliográficas](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/Anexo-2:-Referencias-bibliograficas)
+- [12. Anexos](https://github.com/AlejandroRodriguez1998/DAW-Proyecto/wiki/Anexo-3:-Valoración)
 
 
 
